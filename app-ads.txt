@@ -1,3 +1,2 @@
 # app-ads.txt for Masonry Games
-# Add the line AdMob gives you (AdMob > Apps > View all apps > app-ads.txt), e.g.
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8978690245334049, DIRECT, f08c47fec0942fa0
