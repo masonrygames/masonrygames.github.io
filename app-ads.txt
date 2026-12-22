@@ -1,0 +1,3 @@
+# app-ads.txt for Masonry Games
+# Paste the lines AppLovin gives you here (MAX dashboard: Account > app-ads.txt), one per line, e.g.
+# applovin.com, YOUR_ID, DIRECT, (ID from AppLovin)
